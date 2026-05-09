@@ -92,7 +92,7 @@ done
 echo -e "${GREEN} 标准目录结构创建完成${NC}"
 
 # 4. 生成.gitignore(对应skill STEP 3)
-echo -e "${YELLOW} 正在生成标准.gitignore...${NC}"
+echo -e "${YELLOW} 正在生成标准的.gitignore...${NC}"
 GITIGNORE_CONTENT='# dependencies
 node_modules/
 .pnp/
@@ -148,14 +148,14 @@ coverage/
 test-results/'
 
 echo "$GITIGNORE_CONTENT" > "$WORKSPACE_ROOT/.gitignore" || { echo -e "${RED} .gitignore生成失败${NC}"; exit 1; }
-echo -e "${GREEN} .gitignore生成完成${NC}"
+echo -e "${GREEN} .gitignore 生成完成${NC}"
 
 # 5. 生成AGENTS.md(对应skill STEP 4)
 echo -e "${YELLOW} 正在生成完整版AGENTS.md...${NC}"
 AGENTS_CONTENT='# AGENTS.md
 # 智能体协作指南 & 项目知识地图
 ## 核心说明
-本文件是项目智能体的核心知识入口,所有代理必须优先读取本文件,明确目录定位、工作流程和核心规则,确保执行一致性。
+本文件是项目智能体的核心知识入口,所有代理必须优先读取本文件,明确目录定位,工作流程和核心规则,确保执行一致性。
 
 ## 1. 项目入口
 - 项目说明: README.md
@@ -164,10 +164,10 @@ AGENTS_CONTENT='# AGENTS.md
 - 项目初始化技能: harness/skills/initialize-ai-project.md
 
 ## 2. 智能体角色定义(路径对齐)
-- 规划代理: agents/planner.yaml (任务分解、制定计划)
-- 实现代理: agents/implementer.yaml (代码实现、测试编写)
-- 评审代理: agents/reviewer.yaml (代码评审、质量校验)
-- 测试代理: agents/tester.yaml (验收测试、集成测试)
+- 规划代理: agents/planner.yaml (任务分解,制定计划)
+- 实现代理: agents/implementer.yaml (代码实现,测试编写)
+- 评审代理: agents/reviewer.yaml (代码评审,质量校验)
+- 测试代理: agents/tester.yaml (验收测试,集成测试)
 - 安全审计代理: agents/security-auditor.yaml (安全合规检查)
 - 垃圾回收代理: agents/garbage-collector.yaml (技术债务清理)
 
@@ -218,12 +218,12 @@ AGENTS_CONTENT='# AGENTS.md
   - 质量门禁:03-quality-gates.md
   - 安全基线:04-security-baseline.md
 - 领域规范:docs/domain-specs/(各业务领域专属规范)
-- 参考资料:docs/references/(API规范、设计系统等)
+- 参考资料:docs/references/(API规范,设计系统等)
 - 产品规格:docs/product-specs/(需求文档)
-- 设计文档:docs/design-docs/(架构设计、模块设计)
+- 设计文档:docs/design-docs/(架构设计,模块设计)
 - 执行计划:docs/execution-plans/(任务执行计划)
-- 技术债务:docs/tech-debt/(债务跟踪、清理计划)
-- 自动生成文档:docs/agent-generated/(代理生成的API文档、数据库文档)
+- 技术债务:docs/tech-debt/(债务跟踪,清理计划)
+- 自动生成文档:docs/agent-generated/(代理生成的API文档,数据库文档)
 
 ## 11. 代码模板(标准化生成)
 - 领域模块模板:templates/domain/
@@ -233,14 +233,14 @@ AGENTS_CONTENT='# AGENTS.md
 
 ## 12. 可观测性(全链路追踪)
 - 执行追踪:observability/traces/(任务执行轨迹)
-- 性能指标:observability/metrics/(代理执行效率、代码质量指标)
+- 性能指标:observability/metrics/(代理执行效率,代码质量指标)
 - 监控仪表板:observability/dashboards/(可视化监控)
-- 审计日志:observability/audits/(文件访问、命令执行日志)
+- 审计日志:observability/audits/(文件访问,命令执行日志)
 
 ## 13. 代理记忆(经验复用)
-- 经验教训:memory/lessons-learned/(常见错误、最佳实践)
+- 经验教训:memory/lessons-learned/(常见错误,最佳实践)
 - 上下文缓存:memory/context-cache/(领域上下文摘要)
-- 人类反馈:memory/feedback/(评审意见、纠正记录)
+- 人类反馈:memory/feedback/(评审意见,纠正记录)
 
 ## 14. 源代码与测试
 - 主源代码:src/(按领域划分)
@@ -252,8 +252,8 @@ AGENTS_CONTENT='# AGENTS.md
 1. 人类/代理在intent/active/创建结构化任务意图(使用intent/templates/模板)
 2. 代理读取本文件,明确目录定位和核心规则
 3. 代理调用对应技能(harness/skills/),按工作流执行任务
-4. 在src/和tests/中完成开发、测试,遵循docs/core-rules/规范
-5. 执行自检(运行测试、校验规范),通过后提交
+4. 在src/和tests/中完成开发,测试,遵循docs/core-rules/规范
+5. 执行自检(运行测试,校验规范),通过后提交
 6. 任务完成后,将意图文件归档到intent/archived/
 7. 提取经验教训,更新到memory/lessons-learned/'
 
