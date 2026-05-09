@@ -14,7 +14,6 @@ It will auto create:
 
 ## Features
 - One-click full workspace initialization
-- Strict unified naming & folder hierarchy
 - Predefined Markdown / YAML / JSON format specification
 - Built-in structure validation
 - Minimal permission control by RBAC
